@@ -605,14 +605,14 @@ footer p{font-size:13px;color:var(--muted)}
           </ul>
 
           <div class="rows" id="rows">
-            <div class="row"><span class="lbl">Harga normal</span><span class="val"><s>Rp249.000</s></span></div>
-            <div class="row"><span class="lbl">Potongan perkenalan</span><span class="val disc">−Rp170.000</span></div>
-            <div class="row"><span class="lbl">Harga produk</span><span class="val" id="rowPrice">Rp79.000</span></div>
+            <div class="row"><span class="lbl">Harga normal</span><span class="val"><s>Rp299.000</s></span></div>
+            <div class="row"><span class="lbl">Potongan perkenalan</span><span class="val disc">−Rp200.000</span></div>
+            <div class="row"><span class="lbl">Harga produk</span><span class="val" id="rowPrice">Rp99.000</span></div>
           </div>
 
           <div class="total">
             <span class="lbl">Total bayar</span>
-            <span class="val" id="totalPrice">Rp79.000</span>
+            <span class="val" id="totalPrice">Rp99.000</span>
           </div>
           <p class="once">Sekali bayar untuk program 21 pagi dan semua alat, tanpa langganan.</p>
         </section>
@@ -769,14 +769,14 @@ footer p{font-size:13px;color:var(--muted)}
 (function () {
   "use strict";
 
-  var FALLBACK_PRICE = 79000;
+  var FALLBACK_PRICE = 99000;
   /* Opsional. Biarkan kosong: varian dideteksi otomatis dari store Scalev.
      Isi hanya kalau kamu mau mengunci checkout ini ke satu varian tertentu. */
   var TARGET_VARIANT_UNIQUE_ID = "";
   var PRODUCT_NAME_HINT = "chiwalk";
   var POST_PAYMENT_REDIRECT_URL = "https://chiwalk-kit.netlify.app/payment/success";
   var PRODUCT_FALLBACK_NAME = "ChiWalk";
-  var LIST_PRICE = 249000; /* harga coret */
+  var LIST_PRICE = 299000; /* harga coret */
 
   var state = {
     item: null,          // { type, variantUniqueId | bundlePriceOptionUniqueId }
